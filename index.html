@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Singhasari Hunian Komersial — Ikon Baru Hunian & Tempat Usaha di Malang</title>
+  <meta name="description" content="Singhasari Hunian Komersial (SHK) oleh PT Balten Sejahtera. Properti ruko modern berkonsep SOHO 3 lantai di jalan utama Singosari, Malang. Eksklusif hanya 18 unit." />
+
+  <!-- Google Fonts: Playfair Display (mengikuti karakter serif logo) & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-cream: #FAF8F5;
+      --bg-sand: #F1ECE3;
+      --bg-dark: #181715;
+      --bg-dark-card: #22201D;
+      --text-main: #1F1D1A;
+      --text-muted: #5E5951;
+      --text-light: #F7F4EE;
+      --gold: #C8A24A;
+      --gold-light: #E2C478;
+      --terracotta: #B6643C;
+      --border-light: rgba(31, 29, 26, 0.1);
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-soft: 0 18px 45px rgba(24, 23, 21, 0.08);
+      --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.2;
+      font-weight: 600;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 14px 0;
+      transition: var(--transition);
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .navbar.scrolled {
+      padding: 10px 0;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-main);
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      box-shadow: 0 8px 20px rgba(24, 23, 21, 0.18);
+    }
+
+    .btn-primary:hover {
+      background: var(--terracotta);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold) 0%, #B38A33 100%);
+      color: #161512;
+      box-shadow: 0 10px 25px rgba(200, 162, 74, 0.3);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline-light:hover {
+      background: #fff;
+      color: var(--bg-dark);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--text-main);
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      position: relative;
+      min-height: 96vh;
+      padding-top: 110px;
+      padding-bottom: 60px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      overflow: hidden;
+      background-color: var(--bg-dark);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 1;
+      transform: scale(1.03);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        105deg,
+        rgba(20, 18, 16, 0.9) 0%,
+        rgba(20, 18, 16, 0.72) 48%,
+        rgba(20, 18, 16, 0.35) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 720px;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      background: rgba(200, 162, 74, 0.18);
+      border: 1px solid rgba(200, 162, 74, 0.5);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold-light);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4.1rem);
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+      font-style: italic;
+    }
+
+    .hero-desc {
+      font-size: 1.08rem;
+      color: rgba(255, 255, 255, 0.86);
+      margin-bottom: 34px;
+      max-width: 600px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(120px, 1fr));
+      gap: 20px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .stat-item strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.85rem;
+      color: var(--gold-light);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .stat-item span {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* ================= SECTION COMMON ================= */
+    section {
+      padding: 96px 0;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.6vw, 2.9rem);
+      margin-bottom: 18px;
+      color: var(--text-main);
+    }
+
+    .section-subtitle {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 650px;
+    }
+
+    /* ================= KONSEP SOHO ================= */
+    .concept-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .concept-visuals {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .concept-img-main {
+      grid-column: span 2;
+      height: 320px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .concept-img-sub {
+      height: 200px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .concept-visuals img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .concept-visuals > div:hover img {
+      transform: scale(1.05);
+    }
+
+    .pillar-list {
+      margin-top: 32px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .pillar-card {
+      display: flex;
+      gap: 16px;
+      padding: 20px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+
+    .pillar-card:hover {
+      border-color: var(--gold);
+      transform: translateX(4px);
+    }
+
+    .pillar-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-sand);
+      color: var(--terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+
+    .pillar-card h4 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= LOKASI & DEMOGRAFI ================= */
+    .location-section {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .location-section .section-title {
+      color: #fff;
+    }
+
+    .location-section .section-subtitle {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .location-section .section-tag {
+      color: var(--gold-light);
+    }
+
+    .location-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+      margin-top: 48px;
+      align-items: start;
+    }
+
+    .bps-box {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+
+    .bps-highlight {
+      display: flex;
+      gap: 24px;
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .bps-metric strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: var(--gold-light);
+    }
+
+    .bps-metric span {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .traffic-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .traffic-list li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 0.94rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .traffic-list li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    .travel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .travel-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      transition: var(--transition);
+    }
+
+    .travel-card:hover {
+      background: rgba(200, 162, 74, 0.1);
+      border-color: rgba(200, 162, 74, 0.45);
+    }
+
+    .travel-time {
+      display: inline-block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+
+    .travel-place {
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: #fff;
+    }
+
+    .travel-note {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.6);
+      margin-top: 4px;
+    }
+
+    .amenities-strip {
+      margin-top: 28px;
+      padding: 20px 24px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-dark);
+    }
+
+    .amenities-strip h4 {
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    /* ================= INSPIRASI USAHA & PEMBAGIAN RUANG ================= */
+    .spaces-section {
+      background: var(--bg-sand);
+    }
+
+    .floor-split {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin: 40px 0 56px;
+    }
+
+    .floor-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 28px 32px;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    }
+
+    .floor-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: var(--bg-dark);
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .floor-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 8px;
+    }
+
+    .floor-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Interactive Tabs */
+    .tabs-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .tab-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border-light);
+      background: #fff;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .tab-btn:hover {
+      border-color: var(--terracotta);
+    }
+
+    .tab-btn.active {
+      background: var(--bg-dark);
+      color: var(--gold-light);
+      border-color: var(--bg-dark);
+    }
+
+    .tab-showcase {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--border-light);
+    }
+
+    .showcase-img-wrap {
+      height: 470px;
+      position: relative;
+      background: #1a1917;
+    }
+
+    .showcase-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.3s ease;
+    }
+
+    .showcase-info {
+      padding: 42px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .showcase-category {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terracotta);
+      margin-bottom: 10px;
+    }
+
+    .showcase-info h3 {
+      font-size: 1.85rem;
+      margin-bottom: 14px;
+    }
+
+    .showcase-info p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .idea-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .idea-tag {
+      padding: 6px 12px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+
+    /* ================= TARGET PEMBELI & INVESTASI ================= */
+    .target-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-top: 44px;
+    }
+
+    .target-card {
+      padding: 36px;
+      border-radius: var(--radius-lg);
+      background: #fff;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.04);
+    }
+
+    .target-card.investor {
+      background: linear-gradient(155deg, #1E1C19 0%, #2C2722 100%);
+      color: #fff;
+      border-color: rgba(200, 162, 74, 0.3);
+    }
+
+    .target-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 18px;
+    }
+
+    .target-card.investor h3 {
+      color: var(--gold-light);
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.96rem;
+    }
+
+    .check-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(182, 100, 60, 0.14);
+      color: var(--terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .investor .check-icon {
+      background: rgba(200, 162, 74, 0.2);
+      color: var(--gold-light);
+    }
+
+    /* ================= PENGEMBANG & EKSKLUSIVITAS 18 UNIT ================= */
+    .developer-section {
+      background: #fff;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .dev-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .dev-gallery {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .dev-gallery img {
+      width: 100%;
+      height: 410px;
+      object-fit: cover;
+    }
+
+    .unit-scarcity {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(24, 23, 21, 0.9);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(200, 162, 74, 0.45);
+    }
+
+    .unit-scarcity strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.45rem;
+      color: var(--gold-light);
+    }
+
+    .unit-scarcity span {
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .portfolio-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .portfolio-badge {
+      padding: 12px 18px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .portfolio-badge span {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    /* ================= CTA & FORM KONSULTASI ================= */
+    .cta-section {
+      background: var(--bg-sand);
+    }
+
+    .cta-box {
+      background: var(--bg-dark);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 56px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      box-shadow: 0 25px 60px rgba(24, 23, 21, 0.22);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+      color: #fff;
+      margin-bottom: 16px;
+    }
+
+    .cta-box p {
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 24px;
+    }
+
+    .lead-form {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      padding: 32px;
+      border-radius: var(--radius-md);
+      display: grid;
+      gap: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .form-group select option {
+      background: var(--bg-dark);
+      color: #fff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--gold);
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #11100E;
+      color: rgba(255, 255, 255, 0.72);
+      padding: 56px 0 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-logo-wrap {
+      background: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+
+    .footer-logo-wrap img {
+      height: 54px;
+      width: auto;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    /* ================= ANIMASI REVEAL ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 992px) {
+      .concept-grid,
+      .location-layout,
+      .tab-showcase,
+      .dev-grid,
+      .cta-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .showcase-img-wrap {
+        height: 320px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--bg-cream);
+        padding: 24px;
+        border-bottom: 1px solid var(--border-light);
+        gap: 18px;
+      }
+
+      .floor-split,
+      .target-grid,
+      .travel-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-box {
+        padding: 32px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="brand-logo">
+        <img src="Assets/singhasari-logo.webp" alt="Singhasari Hunian Komersial Logo" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#konsep">Konsep SOHO</a></li>
+        <li><a href="#lokasi">Lokasi Strategis</a></li>
+        <li><a href="#inspirasi">Inspirasi Usaha</a></li>
+        <li><a href="#investasi">Keunggulan Investasi</a></li>
+        <li><a href="#pengembang">Pengembang</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#konsultasi" class="btn btn-primary">Jadwalkan Survei</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Buka Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="beranda">
+    <!-- Gambar Fasad Depan Ruko Modern -->
+    <img src="assets/eksterior-fasad.jpg" alt="Fasad Modern Singhasari Hunian Komersial" class="hero-bg" />
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="badge-dot"></span>
+          Eksklusif Hanya 18 Unit • Pusat Kota Singosari, Malang
+        </div>
+
+        <h1>Ikon Baru Hunian &amp; <span>Tempat Usaha</span> di Malang</h1>
+
+        <p class="hero-desc">
+          Bukan sekadar tempat usaha. Di <strong>Singhasari Hunian Komersial</strong>, Anda mendapatkan rumah yang nyaman sekaligus ruang bisnis modern berkonsep SOHO—hemat biaya, hemat waktu, tepat di pusat perkembangan Singosari.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#konsultasi" class="btn btn-gold">Dapatkan Pricelist &amp; Siteplan</a>
+          <a href="#inspirasi" class="btn btn-outline-light">Lihat Inspirasi Ruang</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>18 Unit</strong>
+            <span>Ketersediaan Terbatas</span>
+          </div>
+          <div class="stat-item">
+            <strong>182.000+</strong>
+            <span>Populasi Singosari (BPS)</span>
+          </div>
+          <div class="stat-item">
+            <strong>2 Menit</strong>
+            <span>ke Pasar Singosari</span>
+          </div>
+          <div class="stat-item">
+            <strong>3 Lantai</strong>
+            <span>Konsep SOHO Serbaguna</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONSEP SOHO -->
+  <section id="konsep">
+    <div class="container">
+      <div class="concept-grid">
+        <div class="reveal">
+          <span class="section-tag">Mengenal Konsep Kami</span>
+          <h2 class="section-title">Rumah Nyaman dan Usaha dalam Satu Tempat</h2>
+          <p class="section-subtitle">
+            Singhasari Hunian Komersial dirancang untuk menjawab kebutuhan pelaku usaha masa kini. Dengan konsep <strong>Small Office Home Office (SOHO)</strong>, Anda tidak perlu lagi menyewa tempat usaha terpisah dan tidak habis waktu di perjalanan.
+          </p>
+
+          <div class="pillar-list">
+            <div class="pillar-card">
+              <div class="pillar-icon">01</div>
+              <div>
+                <h4>Hemat Biaya &amp; Waktu Operasional</h4>
+                <p>Satu bangunan untuk dua fungsi sekaligus—menekan biaya sewa ruko dan memangkas waktu tempuh harian Anda.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">02</div>
+              <div>
+                <h4>Desain Modern yang Timeless</h4>
+                <p>Perpaduan arsitektur bata ekspos hangat dan rangka baja gelap yang modern, tidak cepat ketinggalan zaman, dan mudah dimanfaatkan.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon">03</div>
+              <div>
+                <h4>Ruang Serbaguna &amp; Fleksibel</h4>
+                <p>Tata ruang lapang dengan pencahayaan alami maksimal, menjaga kenyamanan hidup keluarga tanpa mengganggu aktivitas bisnis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="concept-visuals reveal">
+          <div class="concept-img-main">
+            <img src="assets/interior-hunian-1.jpg" alt="Interior Ruang Keluarga dan Ruang Makan Modern Singhasari" />
+          </div>
+          <div class="concept-img-sub">
+            <img src="assets/interior-hunian-2.jpg" alt="Sudut Ruang Tamu Minimalis Singhasari" />
+          </div>
+          <div class="concept-img-sub">
+            <img src="assets/interior-kamar.jpg" alt="Kamar Tidur Nyaman Lantai Atas" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI & DEMOGRAFI -->
+  <section class="location-section" id="lokasi">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Banyak Calon Pembeli, Lalu Lintas Ramai</span>
+        <h2 class="section-title">Di Pusat Perkembangan Usaha Singosari</h2>
+        <p class="section-subtitle">
+          Berada tepat di jalan utama kawasan ramai pembeli, dikelilingi permukiman padat, pasar, dan jalur penghubung antar-kota.
+        </p>
+      </div>
+
+      <div class="location-layout">
+        <!-- Data Demografi BPS -->
+        <div class="bps-box reveal">
+          <div class="bps-highlight">
+            <div class="bps-metric">
+              <strong>182.000+</strong>
+              <span>Jiwa Penduduk (Terbanyak di Kab. Malang)</span>
+            </div>
+            <div class="bps-metric">
+              <strong>3.280/km²</strong>
+              <span>Kepadatan di 17 Desa &amp; Kelurahan</span>
+            </div>
+          </div>
+
+          <p style="font-size: 0.9rem; color: rgba(255,255,255,0.7);">
+            <em>Sumber Data: Badan Pusat Statistik (BPS) — 3 Kelurahan &amp; 14 Desa.</em> Setiap hari lokasi dilewati arus lalu lintas tinggi dari:
+          </p>
+
+          <ul class="traffic-list">
+            <li><strong>Pasar &amp; Pedagang Sekitar:</strong> Ribuan pelaku usaha dan pembeli aktif setiap hari di dekat Pasar Singosari.</li>
+            <li><strong>Permukiman Warga Padat:</strong> Terhubung langsung dengan kawasan hunian padat penduduk di Singosari dan Lawang.</li>
+            <li><strong>Jalur Antar-Kota &amp; Industri:</strong> Dilintasi pekerja industri setiap hari serta menjadi akses utama menuju bandara.</li>
+          </ul>
+
+          <div class="amenities-strip">
+            <h4>Dikelilingi Fasilitas Penting</h4>
+            <div class="chip-wrap">
+              <span class="chip">Pasar Tradisional &amp; Modern</span>
+              <span class="chip">Stasiun Singosari &amp; Lawang</span>
+              <span class="chip">RS Prima Husada</span>
+              <span class="chip">Kantor Pos</span>
+              <span class="chip">Telkom</span>
+              <span class="chip">Layanan Perbankan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Waktu Tempuh -->
+        <div class="reveal">
+          <div class="travel-grid">
+            <div class="travel-card">
+              <span class="travel-time">0 Menit</span>
+              <div class="travel-place">Tepat di Jalan Utama</div>
+              <div class="travel-note">Visibilitas tinggi untuk papan nama usaha Anda</div>
+            </div>
+            <div class="travel-card">
+              <span class="travel-time">2 Menit</span>
+              <div class="travel-place">Pasar Singosari</div>
+              <div class="travel-note">Pusat perputaran ekonomi &amp; belanja warga</div>
+            </div>
+            <div class="travel-card">
+              <span class="travel-time">2 Menit</span>
+              <div class="travel-place">RSAU dr. Mohammad Moenir</div>
+              <div class="travel-note">Akses fasilitas kesehatan terdekat</div>
+            </div>
+            <div class="travel-card">
+              <span class="travel-time">8 Menit</span>
+              <div class="travel-place">Pintu Tol Singosari</div>
+              <div class="travel-note">Koneksi cepat menuju Kota Malang &amp; Surabaya</div>
+            </div>
+            <div class="travel-card">
+              <span class="travel-time">10 Menit</span>
+              <div class="travel-place">Pintu Tol Lawang</div>
+              <div class="travel-note">Jalur logistik &amp; distribusi antar wilayah</div>
+            </div>
+            <div class="travel-card">
+              <span class="travel-time">20 Menit</span>
+              <div class="travel-place">Bandara Abdulrachman Saleh</div>
+              <div class="travel-note">Akses mudah untuk tamu &amp; perjalanan bisnis</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEMBAGIAN RUANG & INSPIRASI USAHA -->
+  <section class="spaces-section" id="inspirasi">
+    <div class="container">
+      <div class="reveal">
+        <span class="section-tag">Satu Bangunan, Banyak Pilihan Usaha</span>
+        <h2 class="section-title">Pembagian Ruang &amp; Inspirasi Konsep Bisnis</h2>
+        <p class="section-subtitle">
+          Dirancang dengan langit-langit tinggi dan akses tangga yang rapi sehingga zona publik dan zona privat tetap terjaga.
+        </p>
+      </div>
+
+      <!-- Pembagian Ruang Lantai -->
+      <div class="floor-split reveal">
+        <div class="floor-card">
+          <span class="floor-badge">LANTAI 1 • AREA KOMERSIAL</span>
+          <h3>Area Usaha Terbuka untuk Pelanggan</h3>
+          <p>
+            Dirancang dengan fasad kaca luas dan tata ruang fleksibel. Ideal untuk menerima klien, display produk retail, kafe, klinik, maupun area operasional &amp; gudang toko online.
+          </p>
+        </div>
+        <div class="floor-card">
+          <span class="floor-badge">LANTAI 2 &amp; 3 • HUNIAN / EKSPANSI</span>
+          <h3>Ruang Pribadi Nyaman atau Perluasan Kantor</h3>
+          <p>
+            Ruang privat yang tenang dan nyaman untuk tempat tinggal keluarga tercinta, atau dapat dioptimalkan sebagai ruang rapat, studio kreatif, dan ruang kerja tim Anda.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tab Switcher Interaktif -->
+      <div class="reveal">
+        <div class="tabs-header" id="businessTabs">
+          <button class="tab-btn active" data-tab="dental">Klinik &amp; Kesehatan</button>
+          <button class="tab-btn" data-tab="showroom">Showroom &amp; Retail</button>
+          <button class="tab-btn" data-tab="barber">Barbershop &amp; Studio</button>
+          <button class="tab-btn" data-tab="otomotif">Otomotif &amp; Hobi</button>
+          <button class="tab-btn" data-tab="laundry">Layanan &amp; Laundry</button>
+          <button class="tab-btn" data-tab="hunian">Hunian Keluarga</button>
+        </div>
+
+        <div class="tab-showcase">
+          <div class="showcase-img-wrap">
+            <img id="tabImage" src="assets/usaha-dental.jpg" alt="Inspirasi Ruang Klinik Dental Singhasari" />
+          </div>
+          <div class="showcase-info">
+            <span class="showcase-category" id="tabCategory">Jasa Kesehatan &amp; Kecantikan</span>
+            <h3 id="tabTitle">Klinik Gigi, Apotek &amp; Salon Kecantikan</h3>
+            <p id="tabDesc">
+              Area resepsionis yang elegan di lantai dasar berpadu dengan ruang perawatan atau konsultasi privat di lantai mezzanine. Menciptakan kesan profesional dan terpercaya bagi pasien Anda.
+            </p>
+            <div class="idea-tags" id="tabTags">
+              <span class="idea-tag">Klinik Gigi &amp; Umum</span>
+              <span class="idea-tag">Apotek Modern</span>
+              <span class="idea-tag">Klinik Kecantikan</span>
+              <span class="idea-tag">Ruang Konsultasi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIAPA YANG COCOK MEMBELI SHK -->
+  <section id="investasi">
+    <div class="container">
+      <div class="reveal" style="text-align: center; max-width: 720px; margin: 0 auto;">
+        <span class="section-tag">Nilai Guna &amp; Nilai Investasi</span>
+        <h2 class="section-title">Siapa yang Tepat Memiliki Unit SHK?</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Baik untuk digunakan sendiri mengembangkan bisnis maupun sebagai instrumen aset produktif jangka panjang di Kabupaten Malang.
+        </p>
+      </div>
+
+      <div class="target-grid">
+        <div class="target-card reveal">
+          <h3>1. Pelaku Usaha &amp; UMKM</h3>
+          <ul class="check-list">
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Penjual Online (E-Commerce):</strong> Lantai bawah sebagai gudang &amp; packing, lantai atas untuk operasional dan tempat tinggal.</div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Pengusaha Kuliner &amp; F&amp;B:</strong> Kedai kopi, toko roti, dan ruang kerja bersama (*coworking space*) di jalur ramai.</div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Penyedia Jasa Profesional:</strong> Klinik, kantor hukum, konsultan, studio foto, maupun agensi digital.</div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Distributor, Grosir &amp; Kantor Cabang:</strong> Lokasi strategis dekat gerbang tol Singosari &amp; Lawang.</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="target-card investor reveal">
+          <h3>2. Investor Jangka Panjang</h3>
+          <ul class="check-list">
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Capital Gain Menjanjikan:</strong> Keuntungan dari kenaikan nilai properti di pusat pertumbuhan ekonomi Singosari dengan populasi terbesar di Kabupaten Malang.</div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Passive Income dari Sewa:</strong> Memiliki aset komersial siap pakai dengan permintaan sewa tinggi dari pelaku usaha lokal maupun cabang perusahaan.</div>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <div><strong>Supply Terbatas (Scarcity Value):</strong> Kawasan eksklusif yang hanya terdiri dari 18 unit menjaga nilai eksklusivitas dan daya saing sewa tetap tinggi.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGEMBANG & SITEPLAN EKSKLUSIF -->
+  <section class="developer-section" id="pengembang">
+    <div class="container">
+      <div class="dev-grid">
+        <div class="dev-gallery reveal">
+          <img src="assets/eksterior-perspektif.jpg" alt="Kawasan Ruko Modern Singhasari Hunian Komersial" />
+          <div class="unit-scarcity">
+            <strong>Hanya 18 Unit</strong>
+            <span>Kawasan Komersial &amp; Hunian Eksklusif</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="section-tag">Tentang Pengembang</span>
+          <h2 class="section-title">Dikembangkan oleh PT Balten Sejahtera</h2>
+          <p class="section-subtitle">
+            Kepercayaan Anda adalah prioritas kami. <strong>PT Balten Sejahtera</strong> merupakan pengembang berpengalaman di balik kesuksesan kawasan komersial dan hunian berkualitas di Malang Raya.
+          </p>
+          <p style="margin-top: 14px; color: var(--text-muted); font-size: 0.96rem;">
+            Kini hadir karya terbaru kami, <strong>Singhasari Hunian Komersial</strong>—properti modern yang menyatukan kenyamanan tempat tinggal dan potensi bisnis maksimal dalam satu bangunan terpadu.
+          </p>
+
+          <div class="portfolio-badges">
+            <div class="portfolio-badge">
+              <span>Portofolio Pergudangan</span>
+              KL BIZ HUB
+            </div>
+            <div class="portfolio-badge">
+              <span>Portofolio Perumahan</span>
+              Grianan Agung
+            </div>
+            <div class="portfolio-badge">
+              <span>Karya Terbaru</span>
+              Singhasari Hunian Komersial
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOKASI GOOGLE MAPS -->
+  <section class="maps-section" id="peta-lokasi" style="padding: 80px 0; background: #f8f9fa;">
+    <div class="container">
+      <div class="reveal" style="text-align: center; max-width: 720px; margin: 0 auto 36px;">
+        <span class="section-tag">Lokasi Proyek</span>
+        <h2 class="section-title">Temukan Lokasi Singhasari Hunian Komersial</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Berada di kawasan strategis Ruko Hunian Singosari (SHK), mudah diakses dari jalur utama Singosari, Kabupaten Malang.
+        </p>
+      </div>
+
+      <div class="reveal" style="border-radius: 18px; overflow: hidden; box-shadow: 0 18px 45px rgba(15, 23, 42, 0.1); border: 1px solid rgba(15, 23, 42, 0.08); background: #fff;">
+        <iframe
+          src="https://www.google.com/maps?q=-7.8931055,112.671591&hl=id&z=17&output=embed"
+          width="100%"
+          height="420"
+          style="border: 0; display: block;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta Lokasi Ruko Hunian Singosari (SHK)">
+        </iframe>
+      </div>
+
+      <div class="reveal" style="text-align: center; margin-top: 24px;">
+        <a
+          href="https://maps.app.goo.gl/c9zDG5Rc6sSjwsJo6"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 999px; background: #1a2e25; color: #fff; font-weight: 600; font-size: 0.95rem; text-decoration: none; box-shadow: 0 8px 20px rgba(26, 46, 37, 0.2);">
+          📍 Buka di Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & FORM KONSULTASI -->
+  <section class="cta-section" id="konsultasi">
+    <div class="container">
+      <div class="cta-box reveal">
+        <div>
+          <span class="section-tag" style="color: var(--gold-light);">Penawaran Eksklusif • 18 Unit</span>
+          <h2>Amankan Unit Usaha &amp; Hunian Anda Sekarang</h2>
+          <p>
+            Dapatkan brosur lengkap, denah kawasan (siteplan), skema pembayaran fleksibel, serta jadwalkan survei lokasi langsung bersama tim marketing kami.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem; color: rgba(255,255,255,0.85);">
+            <span>📍 Jalan Utama Singosari, Kab. Malang</span>
+            <span>⏱️ 2 Menit dari Pasar Singosari</span>
+          </div>
+        </div>
+
+        <form class="lead-form" id="inquiryForm">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+          </div>
+          <div class="form-group">
+            <label for="whatsapp">Nomor WhatsApp</label>
+            <input type="tel" id="whatsapp" placeholder="Contoh: 081234567890" required />
+          </div>
+          <div class="form-group">
+            <label for="tujuan">Rencana Penggunaan Unit</label>
+            <select id="tujuan">
+              <option value="Usaha & Tempat Tinggal (SOHO)">Usaha &amp; Tempat Tinggal (SOHO)</option>
+              <option value="Klinik / Kantor / Studio">Klinik / Kantor / Studio Profesional</option>
+              <option value="Retail / F&B / Toko Online">Retail / F&amp;B / Gudang Toko Online</option>
+              <option value="Investasi Properti">Investasi Jangka Panjang</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 6px;">
+            Konsultasi &amp; Minta Siteplan via WhatsApp
+          </button>
+          <p id="formFeedback" style="font-size: 0.82rem; color: var(--gold-light); display: none; text-align: center;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo-wrap">
+            <img src="Assets/singhasari-logo.webp" alt="Logo Singhasari Hunian Komersial" />
+          </div>
+          <p style="max-width: 380px; font-size: 0.9rem;">
+            Ikon baru hunian dan tempat usaha modern di pusat kota Singosari, Kabupaten Malang. Dikembangkan oleh PT Balten Sejahtera.
+          </p>
+        </div>
+
+        <div style="display: grid; gap: 8px; font-size: 0.9rem;">
+          <strong style="color: #fff;">Lokasi Kawasan</strong>
+          <span>Jl. Rogonoto, Losari, Kec. Singosari, Kabupaten Malang, Jawa Timur 65153</span>
+          <span>Dekat Pasar Singosari &amp; Akses Pintu Tol Singosari</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Singhasari Hunian Komersial — PT Balten Sejahtera. All rights reserved.</span>
+        <span>Hanya 18 Unit Eksklusif</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // 2. Sticky Navbar Shadow
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // 3. Interactive Business Inspiration Tabs
+    const tabData = {
+      dental: {
+        img: 'assets/usaha-dental.jpg',
+        category: 'Jasa Kesehatan & Kecantikan',
+        title: 'Klinik Gigi, Apotek & Salon Kecantikan',
+        desc: 'Area resepsionis yang elegan di lantai dasar berpadu dengan ruang perawatan atau konsultasi privat di lantai mezzanine. Menciptakan kesan profesional dan terpercaya bagi pasien Anda.',
+        tags: ['Klinik Gigi & Umum', 'Apotek Modern', 'Klinik Kecantikan', 'Ruang Konsultasi']
+      },
+      showroom: {
+        img: 'assets/usaha-showroom.jpg',
+        category: 'Retail & Perdagangan',
+        title: 'Showroom Produk, Toko Oleh-Oleh & Retail',
+        desc: 'Tata ruang luas dengan pencahayaan modern memudahkan penataan rak display produk elektronik, pakaian, oleh-oleh khas Malang, hingga kebutuhan grosir.',
+        tags: ['Showroom Elektronik', 'Toko Pakaian', 'Toko Oleh-Oleh', 'Retail & Grosir']
+      },
+      barber: {
+        img: 'assets/usaha-barber.jpg',
+        category: 'Gaya Hidup & Jasa Kreatif',
+        title: 'Barbershop Modern, Studio Kreatif & Agensi',
+        desc: 'Kombinasi dinding bata ekspos dan fasad kaca tinggi memberi karakter industrial yang kuat untuk barbershop premium, studio foto, agensi digital, maupun kantor konsultan.',
+        tags: ['Barbershop Premium', 'Studio Kreatif', 'Agensi Digital', 'Kantor Konsultan']
+      },
+      otomotif: {
+        img: 'assets/usaha-otomotif.jpg',
+        category: 'Otomotif, Hobi & E-Commerce',
+        title: 'Showroom Otomotif & Gudang Toko Online',
+        desc: 'Struktur ruang terbuka sangat ideal untuk memajang suku cadang otomotif, koleksi hobi, atau dijadikan gudang toko online sekaligus kantor operasional yang rapi.',
+        tags: ['Toko Suku Cadang', 'Showroom Hobi', 'Gudang E-Commerce', 'Kantor Operasional']
+      },
+      laundry: {
+        img: 'assets/usaha-laundry.jpg',
+        category: 'Jasa Harian & Kuliner',
+        title: 'Laundry Modern, Kedai Kopi & Coworking',
+        desc: 'Lokasi tepat di tengah kawasan padat penduduk Singosari memastikan arus pelanggan harian untuk bisnis jasa seperti laundry drop-off, kedai kopi, atau toko roti.',
+        tags: ['Laundry Express', 'Kedai Kopi', 'Toko Roti', 'Ruang Kerja Bersama']
+      },
+      hunian: {
+        img: 'assets/interior-hunian-1.jpg',
+        category: 'Lantai 2 & 3 • Area Privat',
+        title: 'Hunian Keluarga yang Hangat & Nyaman',
+        desc: 'Setelah jam kerja selesai, naiklah ke ruang keluarga dan kamar tidur yang tenang dengan jendela tinggi serta akses balkon—kenyamanan rumah tinggal sesungguhnya.',
+        tags: ['Ruang Keluarga Luas', 'Kamar Tidur Balkon', 'Privat & Tenang', 'Pencahayaan Alami']
+      }
+    };
+
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabImage = document.getElementById('tabImage');
+    const tabCategory = document.getElementById('tabCategory');
+    const tabTitle = document.getElementById('tabTitle');
+    const tabDesc = document.getElementById('tabDesc');
+    const tabTags = document.getElementById('tabTags');
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const key = btn.getAttribute('data-tab');
+        const data = tabData[key];
+
+        tabImage.style.opacity = '0.35';
+        setTimeout(() => {
+          tabImage.src = data.img;
+          tabImage.alt = data.title;
+          tabCategory.textContent = data.category;
+          tabTitle.textContent = data.title;
+          tabDesc.textContent = data.desc;
+          tabTags.innerHTML = data.tags.map(t => `<span class="idea-tag">${t}</span>`).join('');
+          tabImage.style.opacity = '1';
+        }, 160);
+      });
+    });
+
+    // 4. Scroll Reveal Animation
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // 5. Form Handler (Simpan ke Backend + Kirim ke WhatsApp Marketing)
+	
+	function getVisitorId() {
+  let id = localStorage.getItem('shk_visitor_id');
+
+  if (!id) {
+    id = window.crypto?.randomUUID
+      ? crypto.randomUUID()
+      : 'shk_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2);
+
+    localStorage.setItem('shk_visitor_id', id);
+  }
+
+  return id;
+}
+
+const visitorId = getVisitorId();
+	
+    const inquiryForm = document.getElementById('inquiryForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value.trim();
+      const wa = document.getElementById('whatsapp').value.trim();
+      const tujuan = document.getElementById('tujuan').value;
+
+      // Buka WhatsApp Marketing sesuai nomor & template yang diminta
+      const nomorMarketing = '6281232345702';
+      const pesan = encodeURIComponent(
+        `Haloo kak! Saya tau Shinghasari Hunian Komersial dari Website. Boleh saya tahu lebih detail tentang Singhasari Hunian Komersial kak?\n\n` +
+        `Nama: ${nama}\n` +
+        `No. WhatsApp: ${wa}\n` +
+        `Rencana Penggunaan Unit: ${tujuan}`
+      );
+
+      formFeedback.style.display = 'block';
+      formFeedback.textContent = 'Terima kasih! Mengarahkan ke WhatsApp Marketing...';
+
+      window.open(`https://wa.me/${nomorMarketing}?text=${pesan}`, '_blank');
+    });
+
+    // 6. Tracker Durasi Baca per Section (Dikirim ke Backend)
+    (function initSectionTracker() {
+      const trackedIds = ['beranda', 'konsep', 'lokasi', 'inspirasi', 'investasi', 'pengembang', 'konsultasi'];
+      const sections = trackedIds.map(id => document.getElementById(id)).filter(Boolean);
+
+      let pendingDurations = {};
+
+      function getActiveSectionId() {
+        const viewportCenter = window.innerHeight * 0.45;
+        let activeId = null;
+        let bestDistance = Infinity;
+
+        sections.forEach(sec => {
+          const rect = sec.getBoundingClientRect();
+          // Cek apakah section terlihat di layar
+          if (rect.bottom > 80 && rect.top < window.innerHeight - 80) {
+            const secCenter = rect.top + rect.height / 2;
+            const dist = Math.abs(secCenter - viewportCenter);
+            if (dist < bestDistance) {
+              bestDistance = dist;
+              activeId = sec.id;
+            }
+          }
+        });
+        return activeId;
+      }
+
+      function flushTracker() {
+        const hasData = Object.values(pendingDurations).some(v => v > 0);
+        if (!hasData) return;
+
+        // Versi statis: tidak mengirim data ke backend PHP
+        pendingDurations = {};
+      }
+
+      // Hitung setiap 1 detik selama tab browser aktif
+      setInterval(() => {
+        if (document.visibilityState === 'visible') {
+          const activeId = getActiveSectionId();
+          if (activeId) {
+            pendingDurations[activeId] = (pendingDurations[activeId] || 0) + 1;
+          }
+        }
+      }, 1000);
+
+      // Kirim rutin tiap 10 detik & saat pengunjung menutup/berpindah tab
+      setInterval(flushTracker, 10000);
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden') flushTracker();
+      });
+      window.addEventListener('pagehide', flushTracker);
+    })();
+  </script>
+</body>
+</html>
